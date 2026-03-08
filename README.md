@@ -60,7 +60,7 @@ detection models
 
 2.  Activate environment:
 
-    Windows: venv`\Scripts`{=tex}`\activate`{=tex}
+    Windows: venv`\Scripts``\activate`
 
     Mac/Linux: source venv/bin/activate
 
